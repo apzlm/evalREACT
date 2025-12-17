@@ -1,7 +1,8 @@
 import { Link, useParams } from 'react-router';
 import './ItemDetails.css';
 import { useEffect, useState } from 'react';
-import { ArrowLeft } from 'lucide-react';
+import { ArrowLeft, Contact } from 'lucide-react';
+import ContactForm from '../ContactForm/ContactForm';
 
 export default function ItemDetails() {
     let params = useParams();
@@ -30,6 +31,7 @@ export default function ItemDetails() {
                     <li><strong>IMDB Rating:</strong> {item.imdbRating}</li>
                 </ul>
             </div>
+            <ContactForm />
         </>
     )
 }   
