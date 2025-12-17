@@ -1,0 +1,19 @@
+itemCard {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 16px;
+    margin: 8px;
+    width: 200px;
+    text-align: center;
+}
+
+itemCardTitle {
+    font-size: 1.2em;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+itemCardContent {
+    font-size: 1em;
+    color: #555;
+}
