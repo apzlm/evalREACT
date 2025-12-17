@@ -13,7 +13,8 @@ function App() {
         <Routes>
           <Route path='/' element={<Layout />} >
             <Route index element={<HomeComponent />} />
-            <Route path='items' element={<ItemList />} >
+            <Route path='items' >
+              <Route index element={<ItemList />} />
               <Route path=':id' element={<ItemDetails />} />
             </Route>
           </Route>
